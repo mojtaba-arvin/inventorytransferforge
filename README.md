@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# InventoryTransferForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Multi-echelon inventory allocation and inter-warehouse transfer decision support across factories, central warehouses, and regional warehouses, using sales, orders, stock, demand, production, and transport context to identify shortage and surplus and rank replenishment or transfers by service impact, cost, and economic value.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Organizations operating multiple factories and warehouses need to balance inventory across a network. Stock may be available at one location while another faces a shortage, but transfer decisions depend on demand, orders, production, lead times, transport constraints, service impact, and cost.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+InventoryTransferForge is an exploratory product concept for identifying network-level inventory imbalances and helping planners compare replenishment and inter-warehouse transfer options.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Multi-echelon inventory context:** relate factories, central warehouses, and regional warehouses within a supply network.
+- **Shortage and surplus detection:** compare stock and demand context across locations.
+- **Replenishment and transfer options:** identify possible transfers or replenishment actions between network nodes.
+- **Service-impact ranking:** evaluate how alternatives may affect availability and service commitments.
+- **Cost and economic-value ranking:** compare transfer, replenishment, and related logistics costs against potential benefits.
+- **Planner review:** expose assumptions, constraints, uncertainty, and trade-offs for human approval.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that stockout reduction, inventory savings, service-level improvement, or economic outcomes have been validated.
+
+## Product boundaries still to validate
+
+The concept focuses on multi-echelon inventory allocation and inter-warehouse transfer decisions. It is not a full ERP, WMS, TMS, general-purpose demand-forecasting engine, or end-to-end supply-chain planning suite.
+
+A recommendation is not a confirmed transfer, purchase order, or automatic replenishment commitment. Planners and authorized operations teams remain responsible for approving decisions and executing them through their operational systems.
+
+The initial network type, SKU profile, customer segment, data availability, planning horizon, and decision authority remain open for discovery.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No optimization method, model, provider, data model, integration, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not InventoryTransferForge product functionality.
 
 ## Why this exists
 
